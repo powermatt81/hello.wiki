@@ -1,4 +1,4 @@
-`<table>
+<table>
   <tr>
     <th>Title</th>
     <th>啟用日期</th>
@@ -8,4 +8,4 @@
     <td>2019/1/10</td>    
   </tr>
 
-</table>`
+</table>
